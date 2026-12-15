@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "repository": "lukelindemulder/mineplot-downloads",
-  "version": "1.1.4",
-  "tag": "v1.1.4",
+  "version": "2.0.0",
+  "tag": "v2.0.0",
   "channel": "latest",
   "public": true,
-  "releaseUrl": "https://github.com/lukelindemulder/mineplot-downloads/releases/tag/v1.1.4",
-  "checksumsUrl": "https://github.com/lukelindemulder/mineplot-downloads/releases/download/v1.1.4/SHA256SUMS.txt",
+  "releaseUrl": "https://github.com/lukelindemulder/mineplot-downloads/releases/tag/v2.0.0",
+  "checksumsUrl": "https://github.com/lukelindemulder/mineplot-downloads/releases/download/v2.0.0/SHA256SUMS.txt",
   "signing": {
     "macSigned": true,
     "windowsSigned": false
@@ -14,22 +14,22 @@
   "windowsPaused": false,
   "platforms": {
     "windows": {
-      "filename": "MinePlot-Setup-1.1.4-x64.exe",
-      "url": "https://github.com/lukelindemulder/mineplot-downloads/releases/download/v1.1.4/MinePlot-Setup-1.1.4-x64.exe",
-      "sha256": "f9d2f0eb0f791d7c790ad9cd4add799198fac198b047792d3f8e4d249fe43522",
-      "bytes": 123130639
+      "filename": "MinePlot-Setup-2.0.0-x64.exe",
+      "url": "https://github.com/lukelindemulder/mineplot-downloads/releases/download/v2.0.0/MinePlot-Setup-2.0.0-x64.exe",
+      "sha256": "f9cae4b92492ce0c0ddfc910c710cb6c121f4af2a4c32a2cc936365231db122b",
+      "bytes": 114078523
     },
     "linux": {
-      "filename": "MinePlot-1.1.4-linux-x86_64.AppImage",
-      "url": "https://github.com/lukelindemulder/mineplot-downloads/releases/download/v1.1.4/MinePlot-1.1.4-linux-x86_64.AppImage",
-      "sha256": "f5b06958091eefa20a552e8021c3bec4fb0505a3534751d7ad8023fd84467096",
-      "bytes": 122774685
+      "filename": "MinePlot-2.0.0-linux-x86_64.AppImage",
+      "url": "https://github.com/lukelindemulder/mineplot-downloads/releases/download/v2.0.0/MinePlot-2.0.0-linux-x86_64.AppImage",
+      "sha256": "7b1c63d3ee1b337a400e2c10a74ffe88dc880eafadd5bd189e6c1a94f53f2f37",
+      "bytes": 119485565
     },
     "macos": {
-      "filename": "MinePlot-1.1.4-macos-arm64.zip",
-      "url": "https://github.com/lukelindemulder/mineplot-downloads/releases/download/v1.1.4/MinePlot-1.1.4-macos-arm64.zip",
-      "sha256": "f137c16718269fdb2d174ab966253a791dc8fc29a9c05a06670d4f365db3df1b",
-      "bytes": 122599915
+      "filename": "MinePlot-2.0.0-macos-arm64.zip",
+      "url": "https://github.com/lukelindemulder/mineplot-downloads/releases/download/v2.0.0/MinePlot-2.0.0-macos-arm64.zip",
+      "sha256": "43df1ace095d175ac62759b8c3ddd6b4814f7bd8aceea47f03d52513ef57df89",
+      "bytes": 119126308
     }
   }
 }
