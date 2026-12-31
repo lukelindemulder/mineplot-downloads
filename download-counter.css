@@ -1,0 +1,49 @@
+.download-counter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 28px auto 12px;
+  padding: 20px 26px;
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, transparent);
+  background: linear-gradient(120deg, var(--tint), var(--paper));
+  box-shadow: 4px 4px 0 #0004;
+  text-align: left;
+}
+.download-counter-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: var(--accent);
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  font-size: 28px;
+}
+.download-counter strong {
+  display: block;
+  color: var(--accent);
+  font-size: clamp(32px, 7vw, 46px);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  letter-spacing: -1.5px;
+}
+.download-counter-label {
+  display: block;
+  margin-top: 6px;
+  color: var(--ink);
+  font-size: 12px;
+}
+#download-counter-note {
+  color: var(--ink);
+  opacity: .65;
+  font-family: monospace;
+  font-size: 10px;
+}
+@media (max-width: 600px) {
+  .download-counter { gap: 12px; padding: 18px; }
+  #download-counter-note { flex-basis: 100%; text-align: center; }
+}
